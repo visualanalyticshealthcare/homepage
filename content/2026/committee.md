@@ -35,3 +35,16 @@ Summary: VAHC 2026 Committee
 - Jürgen Bernard; University of Zurich
 - Annie T. Chen; University of Washington
 - David Gotz; UNC-Chapel Hill
+
+**Reviewers**
+
+- Adriana Arcia, University of San Diego
+- David Borland, RENCI, University of North Carolina at Chapel Hill
+- Harry Hochheiser, University of Pittsburgh
+- Jörn Kohlhammer, Fraunhofer IGD
+- Fabio Kon, University of São Paulo
+- Robert S Laramee, University of Nottingham
+- Gabriela Morgenshtern, University of Zurich
+- Jasna Nuhic, Universitat Pompeu Fabra
+- Priyankkumar Patel, Smith & Nephew
+- Bernhard Preim, Otto von Guericke University Magdeburg
