@@ -21,15 +21,17 @@ Summary: VAHC 2026 Committee
 - Michael Tsai, MD, MSHI; KURA Care (publication) 
 - Diana Lin, DAOM, MSHI; Madigan Army Medical Center (publicity)
 - Victor Lin, MD, FAMIA; US Navy (system and design) 
-- Suguna Kotte, PharmD, MPS-BMHI; University of North Carolina (student / trainee) 
-- Minseo Kim, BSLS; University of North Carolina (student / trainee)
-- Blake Vander Wood MD; Emory University/ Children's Healthcare of Atlanta (student / trainee)
 
+
+**Student Volunteer**
+
+- Srinivasan Ravichandran, MS, PhD Candidate, Arizona State University
+- Minseo Kim, BSLS, University of North Carolina
+- Suguna Kotte, PharmD, MPS-BMHI University of North Carolina
+- Blake Vander Wood MD; Emory University/ Children's Healthcare of Atlanta (student / trainee)
 
 **Steering Committee**
 
 - Jürgen Bernard,		University of Zurich
 - Annie T. Chen,			University of Washington
 - David Gotz,			  UNC-Chapel Hill
-
-
